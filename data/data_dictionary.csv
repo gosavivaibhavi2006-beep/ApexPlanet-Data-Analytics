@@ -1,0 +1,13 @@
+Column_Name	Data_Type	Description	Business_Relevance
+Order_ID	Object (String)	Unique identifier assigned to an order	Track and identify individual orders
+Order_Date	Object (Date)	Date when the order was placed	Analyze daily, monthly and yearly sales trends
+Customer_ID	Object (String)	Unique identifier assigned to a customer	Identify and track customer purchases
+Customer_Name	Object (String)	Name or label of the customer	Understand customer purchasing behaviour
+Age	Float	Age of the customer	Perform customer age-group segmentation
+Gender	Object (String)	Gender of the customer	Analyze purchasing patterns by gender
+City	Object (String)	City where the customer is located	Identify high-performing cities
+Product	Object (String)	Name of the purchased product	Identify popular products
+Category	Object (String)	Category of the purchased product	Compare sales across product categories
+Quantity	Integer	Number of units purchased	Measure product demand and sales volume
+Unit_Price	Float	Price of one unit of the product	Evaluate product pricing
+Total_Sales	Float	Total monetary value of the order	Measure revenue and business performance
